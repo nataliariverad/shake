@@ -512,6 +512,9 @@ body.print .slide{display:block;position:relative;width:1600px;height:900px;page
 #s7 .domino .dl.bs:not(.in),#s7 .domino cite.bs:not(.in){opacity:0}#s7 .domino cite.bs.in{opacity:.6}
 @media (prefers-reduced-motion:reduce){.slide.anim#s7 .f7d,.slide.anim#s7 .f7a,.slide.anim#s7 .f7p{animation:none!important}}
 #s9 .cost9 .rt i{animation:none!important;transform:scaleX(0);transform-origin:left center;transition:transform 1s cubic-bezier(.2,.7,.2,1)}#s9 .cost9.in .rt i{transform:none}#s9 .cost9 .rrow:nth-child(1) .rt i{transition-delay:.35s}#s9 .cost9 .rrow:nth-child(2) .rt i{transition-delay:.75s}#s9 .cost9 .rrow:nth-child(3) .rt i{transition-delay:1.15s}
+.slide.anim#s11 [style*="--q"]{animation-delay:var(--q)!important}.slide.anim#s11 .months span{animation:f11m .5s ease both}@keyframes f11m{from{opacity:0;transform:translateX(-12px)}to{opacity:1;transform:none}}
+.slide.anim#s11 .months span:nth-child(1){animation-delay:300ms}.slide.anim#s11 .months span:nth-child(2){animation-delay:380ms}.slide.anim#s11 .months span:nth-child(3){animation-delay:460ms}.slide.anim#s11 .months span:nth-child(4){animation-delay:540ms}.slide.anim#s11 .months span:nth-child(5){animation-delay:620ms}.slide.anim#s11 .months span:nth-child(6){animation-delay:700ms}.slide.anim#s11 .months span:nth-child(7){animation-delay:780ms}.slide.anim#s11 .months span:nth-child(8){animation-delay:860ms}.slide.anim#s11 .months span:nth-child(9){animation-delay:940ms}.slide.anim#s11 .months span:nth-child(10){animation-delay:1020ms}.slide.anim#s11 .months span:nth-child(11){animation-delay:1100ms}.slide.anim#s11 .months span:nth-child(12){animation-delay:1180ms}
+@media (prefers-reduced-motion:reduce){.slide.anim#s11 .months span{animation:none!important}}
 @media (prefers-reduced-motion:reduce){.slide.anim .wave,.slide.anim .ai,.slide.anim .ag,.slide.anim polyline[pathLength]{animation:none!important}}
 /* ===== Step builds ===== */
 .fc{align-items:center;gap:14px}.lv{font:600 15px/1 var(--body);color:var(--soft);width:64px;text-align:left}.fk b{color:var(--ink)}
@@ -753,19 +756,19 @@ body.print .slide{display:block;position:relative;width:1600px;height:900px;page
 <div class="eyebrow">Execution</div><h2>A 12-month pilot with two decision gates.</h2>
 <div class="body gantt" style="margin-top:28px;height:420px">
  <div class="months"><span>Jan 2027</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span></div>
- <div class="ph" style="left:0.0px;width:222.0px;top:52px;height:96px"><b>Set-up</b><span>Scopes, terms, offer page, webinar, CRM</span></div>
- <div class="ph" style="left:230.0px;width:337.0px;top:156px;height:96px"><b>Phase 1 · Warm channels</b><span>Website, LinkedIn and Instagram live; outbound; first projects signed</span></div>
- <div class="ph" style="left:575.0px;width:337.0px;top:260px;height:96px"><b>Phase 2 · Earned channels</b><span>Live monthly webinar, podcasts, first retainer conversions</span></div>
- <div class="ph dk" style="left:920.0px;width:452.0px;top:364px;height:96px"><b>Phase 3 · Scale</b><span>Paid ads if the go/no-go passes, first live event, retainer base to US$10,500</span></div>
- <div class="gate" style="left:460.0px;height:100px"><i></i></div>
- <div class="gl" style="left:468.0px;top:30px;width:300px"><b>Month 4: margin review</b>If delivery cost is above 30% of the fee, reprice before signing more.</div>
- <div class="gate" style="left:920.0px;height:210px"><i></i></div>
- <div class="gl" style="left:608.0px;top:138px;width:300px;text-align:right;padding:2px 14px 2px 8px"><b>Month 8: go/no-go</b>If any red risk is uncontrolled, hold paid channels.</div>
+ <div class="ph" style="--q:1300ms;left:0.0px;width:222.0px;top:52px;height:96px"><b>Set-up</b><span>Scopes, terms, offer page, webinar, CRM</span></div>
+ <div class="ph" style="--q:1900ms;left:230.0px;width:337.0px;top:156px;height:96px"><b>Phase 1 · Warm channels</b><span>Website, LinkedIn and Instagram live; outbound; first projects signed</span></div>
+ <div class="ph" style="--q:3100ms;left:575.0px;width:337.0px;top:260px;height:96px"><b>Phase 2 · Earned channels</b><span>Live monthly webinar, podcasts, first retainer conversions</span></div>
+ <div class="ph dk" style="--q:4300ms;left:920.0px;width:452.0px;top:364px;height:96px"><b>Phase 3 · Scale</b><span>Paid ads if the go/no-go passes, first live event, retainer base to US$10,500</span></div>
+ <div class="gate" style="--q:2500ms;left:460.0px;height:100px"><i></i></div>
+ <div class="gl" style="--q:2600ms;left:468.0px;top:30px;width:300px"><b>Month 4: margin review</b>If delivery cost is above 30% of the fee, reprice before signing more.</div>
+ <div class="gate" style="--q:3700ms;left:920.0px;height:210px"><i></i></div>
+ <div class="gl" style="--q:3800ms;left:608.0px;top:138px;width:300px;text-align:right;padding:2px 14px 2px 8px"><b>Month 8: go/no-go</b>If any red risk is uncontrolled, hold paid channels.</div>
 </div>
 <div class="chips" style="position:absolute;left:110px;right:110px;top:690px">
- <div class="card"><b>4</b><span>people in core team, plus a network of contractors for specialized skills</span></div>
- <div class="card"><b>8</b><span>KPIs, reviewed monthly</span></div>
- <div class="card"><b>US$18.7k</b><span>pilot cost, all founder time</span></div>
+ <div class="card" style="--q:5300ms"><b>4</b><span>people in core team, plus a network of contractors for specialized skills</span></div>
+ <div class="card" style="--q:6000ms"><b>8</b><span>KPIs, reviewed monthly</span></div>
+ <div class="card" style="--q:6700ms"><b>US$18.7k</b><span>pilot cost, all founder time</span></div>
 </div>
 <div class="src">Source: team plan (report Table 6.1, sections 6.2 and 6.3 and Appendix B.5).</div>
 <svg class="mark" viewBox="-1 -1 140 172" aria-label="Shake"><use href="#sm"/></svg><div class="prog"><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></div>
