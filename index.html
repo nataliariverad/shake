@@ -69,6 +69,7 @@ svg text{font-family:var(--body)}
 .v{background:var(--veil);border-top:5px solid var(--look);border-radius:16px;padding:20px 28px;display:grid;grid-template-columns:230px 1fr;gap:22px;align-items:center;min-height:160px}
 .v .stat{font-size:52px}
 .v .u{font:700 22px/1 var(--display);color:var(--ink);margin-top:8px}
+.v.vt{grid-template-columns:1fr}.v.vt p{font:700 32px/1.2 var(--display);color:var(--ink)}
 .v p{margin:0;font:400 21px/1.35 var(--body);color:var(--soft)}
 .nc{min-height:290px;padding:34px;background:var(--veil)}
 .nc .nh{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:22px}
@@ -521,16 +522,16 @@ body.print .slide{display:block;position:relative;width:1600px;height:900px;page
 <div class="eyebrow">The problem</div><h2>Clients love Shake.<br>However, revenue stalled.</h2>
 <div>
  <div style="position:absolute;left:110px;top:478px;transform:translateY(-50%);width:780px">
-  <ul class="pb">
-   <li><b>Positioned like everyone else</b><span>Too many services, from design and brand to development, make it hard to explain everything Shake does <span class="rf">(report Appendix A)</span>.</span></li>
-   <li><b>Priced like everyone else</b><span>Billed by the hour or by deliverable in a saturated market, so it competes on price on every single lead.</span></li>
-   <li><b>Growth only through the network</b><span>Not sustainable: there is no clear way of acquiring clients beyond the founders’ contacts.</span></li>
+  <ul class="pb" style="gap:52px">
+   <li><b>Positioned like every other studio</b></li>
+   <li><b>Priced by the hour</b></li>
+   <li><b>Clients come through founder’s network only</b></li>
   </ul>
  </div>
- <div class="vs">
-  <div class="v"><div><div class="stat">US$5K</div><div class="u">/month</div></div><p>Revenue ceiling after two years of operating</p></div>
-  <div class="v"><div><div class="stat">US$30</div><div class="u">/hr</div></div><p>on the one retainer, against Shake’s own US$55–81/hr</p></div>
-  <div class="v"><div><div class="stat">24%</div><div class="u">below list price</div></div><p>on client proposals, to close the deal</p></div>
+ <div class="vs" style="top:478px">
+  <div class="v vt"><div><div class="stat" style="white-space:nowrap">US$5K<span style="font-size:30px">/month</span></div><p style="font:500 24px/1.2 var(--body);color:var(--soft);margin-top:6px">Revenue ceiling</p></div></div>
+  <div class="v vt"><p>Price based on hours or deliverables</p></div>
+  <div class="v vt"><p>No sales outreach</p></div>
  </div>
 </div>
 <div class="src">Source: Shake (2026); report sections 2.1, 2.2 and Appendix A.</div>
